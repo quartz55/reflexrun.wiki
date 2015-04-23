@@ -108,12 +108,3 @@ top to a position better fortified than your opponents so
 you have the upper hand in the next fight so that you can
 turn the tides on this game and make him/her pay for what
 they've recently put you through.
-
-These are the basics to dueling as I see them and I'll see
-about expanding a bit on it later when I find the time and
-energy for it.
- 
-I invite people wiser and more well versed in this type of
-game to expand and correct me on the stuff I got wrong
-or didn't cover enough here and I'll make some changes
-if I find your input valuable 
